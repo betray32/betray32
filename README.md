@@ -12,10 +12,3 @@ Most of my code here is backend work, integrations, and things I'm experimenting
 
 Outside of coding, I spend time making and producing music.
 
-<br />
-
-<div align="center">
-
-<img src="./assets/umbreon-crescent-night.svg" width="840" alt="Umbreon with a waning crescent moon and animated stars" />
-
-</div>
