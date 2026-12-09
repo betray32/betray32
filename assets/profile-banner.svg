@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Camilo E. Contreras — Software, cloud y creatividad</title>
+<desc id="desc">Banner oscuro con acentos turquesa y una onda que conecta código y música.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#132b35"/></linearGradient><linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1280" height="360" rx="24" fill="url(#bg)"/><rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+<circle cx="1140" cy="65" r="190" fill="#5eead4" opacity=".035"/>
+<path d="M815 205h35l15-45 22 100 25-145 25 175 25-115 20 55 20-25h195" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+<text x="64" y="72" fill="#5eead4" font-family="Consolas,monospace" font-size="16" letter-spacing="4">BETRAY32 / CEK32</text>
+<text x="60" y="152" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="51" font-weight="700">Camilo E. Contreras</text>
+<text x="64" y="201" fill="#b4c6d4" font-family="Segoe UI,Arial,sans-serif" font-size="23">Software, cloud y creatividad.</text>
+<rect x="64" y="240" width="440" height="1" fill="url(#accent)" opacity=".5"/>
+<text x="64" y="281" fill="#8fa8b9" font-family="Consolas,monospace" font-size="15">BACKEND  /  APIs  /  IA  /  MÚSICA</text>
+<text x="64" y="325" fill="#6d8595" font-family="Consolas,monospace" font-size="13">Construir. Explorar. Crear.</text>
+</svg>
