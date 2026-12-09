@@ -1,14 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-<title id="title">Camilo E. Contreras — Software, cloud y creatividad</title>
-<desc id="desc">Banner oscuro con acentos turquesa y una onda que conecta código y música.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#132b35"/></linearGradient><linearGradient id="accent"><stop stop-color="#5eead4"/><stop offset="1" stop-color="#60a5fa"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern></defs>
-<rect width="1280" height="360" rx="24" fill="url(#bg)"/><rect width="1280" height="360" rx="24" fill="url(#grid)"/>
-<circle cx="1140" cy="65" r="190" fill="#5eead4" opacity=".035"/>
-<path d="M815 205h35l15-45 22 100 25-145 25 175 25-115 20 55 20-25h195" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
-<text x="64" y="72" fill="#5eead4" font-family="Consolas,monospace" font-size="16" letter-spacing="4">BETRAY32 / CEK32</text>
-<text x="60" y="152" fill="#f0f6fc" font-family="Segoe UI,Arial,sans-serif" font-size="51" font-weight="700">Camilo E. Contreras</text>
-<text x="64" y="201" fill="#b4c6d4" font-family="Segoe UI,Arial,sans-serif" font-size="23">Software, cloud y creatividad.</text>
-<rect x="64" y="240" width="440" height="1" fill="url(#accent)" opacity=".5"/>
-<text x="64" y="281" fill="#8fa8b9" font-family="Consolas,monospace" font-size="15">BACKEND  /  APIs  /  IA  /  MÚSICA</text>
-<text x="64" y="325" fill="#6d8595" font-family="Consolas,monospace" font-size="13">Construir. Explorar. Crear.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+<title id="title">Camilo — Java, music and Linux</title>
+<desc id="desc">Dark three-dimensional banner with floating terminal panels and a gently animated audio waveform.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c111b"/><stop offset="1" stop-color="#142632"/></linearGradient>
+<linearGradient id="face" x2=".8" y2="1"><stop stop-color="#233d4b"/><stop offset="1" stop-color="#101c2d"/></linearGradient>
+<linearGradient id="edge" x2="1" y2="1"><stop stop-color="#6ee7d0"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#4c9eab" stop-opacity=".22"/><stop offset="1" stop-color="#4c9eab" stop-opacity="0"/></radialGradient>
+<filter id="shadow" x="-50%" y="-50%" width="220%" height="220%"><feGaussianBlur stdDeviation="14"/></filter>
+</defs>
+<rect width="1280" height="400" rx="24" fill="url(#bg)"/>
+<ellipse cx="990" cy="200" rx="350" ry="260" fill="url(#halo)"/>
+<path d="M650 400L1050 100M780 400L1180 100M910 400L1280 122M1040 400L1280 220M650 340H1280M720 280H1280M800 220H1280" fill="none" stroke="#9bb8cd" stroke-opacity=".045"/>
+<text x="70" y="88" fill="#8aabba" font-family="Consolas,monospace" font-size="13" letter-spacing="3">JAVA / MUSIC / LINUX</text>
+<text x="69" y="207" fill="#050b13" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700">Camilo</text>
+<text x="67" y="203" fill="#28424c" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700">Camilo</text>
+<text x="64" y="198" fill="#edf5f7" font-family="Segoe UI,Arial,sans-serif" font-size="100" font-weight="700" letter-spacing="-4">Camilo</text>
+<rect x="70" y="237" width="42" height="3" rx="1.5" fill="#5eead4"/>
+<text x="70" y="286" fill="#b2c6cf" font-family="Segoe UI,Arial,sans-serif" font-size="21">I work with Java. I make music.</text>
+<text x="70" y="320" fill="#b2c6cf" font-family="Segoe UI,Arial,sans-serif" font-size="21">I like Linux.</text>
+<ellipse cx="960" cy="335" rx="190" ry="20" fill="#03070d" opacity=".6" filter="url(#shadow)"/>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -9;0 0" dur="7s" repeatCount="indefinite"/>
+<g transform="translate(810 199) skewY(-13)">
+<path d="M0 0H310V133L298 145H-12V12Z" fill="#091521" stroke="#314453"/>
+<rect width="298" height="133" rx="12" fill="#172c39" stroke="#446170"/>
+<path d="M22 30H275M22 53H275M22 76H275M22 99H275" stroke="#527688" opacity=".18"/>
+</g>
+<g transform="translate(777 140) skewY(-13)">
+<path d="M0 0H310V145L298 157H-12V12Z" fill="#0a1724" stroke="#314a5b"/>
+<rect width="298" height="145" rx="12" fill="url(#face)" stroke="#6ca7ab" stroke-opacity=".65"/>
+<g transform="translate(27 5)"><rect x="0" y="63.5" width="5" height="37" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="37;15;37" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="63.5;74.6;63.5" dur="1.5s" repeatCount="indefinite"/></rect><rect x="13" y="52" width="5" height="60" rx="2.5" fill="#5eead4"><animate attributeName="height" values="60;24;60" dur="1.72s" repeatCount="indefinite"/><animate attributeName="y" values="52;70;52" dur="1.72s" repeatCount="indefinite"/></rect><rect x="26" y="66.5" width="5" height="31" rx="2.5" fill="#5eead4"><animate attributeName="height" values="31;12;31" dur="1.94s" repeatCount="indefinite"/><animate attributeName="y" values="66.5;75.8;66.5" dur="1.94s" repeatCount="indefinite"/></rect><rect x="39" y="74" width="5" height="16" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="16;6;16" dur="2.16s" repeatCount="indefinite"/><animate attributeName="y" values="74;78.8;74" dur="2.16s" repeatCount="indefinite"/></rect><rect x="52" y="58" width="5" height="48" rx="2.5" fill="#5eead4"><animate attributeName="height" values="48;19;48" dur="2.38s" repeatCount="indefinite"/><animate attributeName="y" values="58;72.4;58" dur="2.38s" repeatCount="indefinite"/></rect><rect x="65" y="54.5" width="5" height="55" rx="2.5" fill="#5eead4"><animate attributeName="height" values="55;22;55" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="54.5;71;54.5" dur="1.5s" repeatCount="indefinite"/></rect><rect x="78" y="71.5" width="5" height="21" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="21;8;21" dur="1.72s" repeatCount="indefinite"/><animate attributeName="y" values="71.5;77.8;71.5" dur="1.72s" repeatCount="indefinite"/></rect><rect x="91" y="70.5" width="5" height="23" rx="2.5" fill="#5eead4"><animate attributeName="height" values="23;9;23" dur="1.94s" repeatCount="indefinite"/><animate attributeName="y" values="70.5;77.4;70.5" dur="1.94s" repeatCount="indefinite"/></rect><rect x="104" y="53.5" width="5" height="57" rx="2.5" fill="#5eead4"><animate attributeName="height" values="57;23;57" dur="2.16s" repeatCount="indefinite"/><animate attributeName="y" values="53.5;70.6;53.5" dur="2.16s" repeatCount="indefinite"/></rect><rect x="117" y="59" width="5" height="46" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="46;18;46" dur="2.38s" repeatCount="indefinite"/><animate attributeName="y" values="59;72.8;59" dur="2.38s" repeatCount="indefinite"/></rect><rect x="130" y="74.5" width="5" height="15" rx="2.5" fill="#5eead4"><animate attributeName="height" values="15;6;15" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="74.5;79;74.5" dur="1.5s" repeatCount="indefinite"/></rect><rect x="143" y="65" width="5" height="34" rx="2.5" fill="#5eead4"><animate attributeName="height" values="34;14;34" dur="1.72s" repeatCount="indefinite"/><animate attributeName="y" values="65;75.2;65" dur="1.72s" repeatCount="indefinite"/></rect><rect x="156" y="52" width="5" height="60" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="60;24;60" dur="1.94s" repeatCount="indefinite"/><animate attributeName="y" values="52;70;52" dur="1.94s" repeatCount="indefinite"/></rect><rect x="169" y="64.5" width="5" height="35" rx="2.5" fill="#5eead4"><animate attributeName="height" values="35;14;35" dur="2.16s" repeatCount="indefinite"/><animate attributeName="y" values="64.5;75;64.5" dur="2.16s" repeatCount="indefinite"/></rect><rect x="182" y="74.5" width="5" height="15" rx="2.5" fill="#5eead4"><animate attributeName="height" values="15;6;15" dur="2.38s" repeatCount="indefinite"/><animate attributeName="y" values="74.5;79;74.5" dur="2.38s" repeatCount="indefinite"/></rect><rect x="195" y="59.5" width="5" height="45" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="45;18;45" dur="1.5s" repeatCount="indefinite"/><animate attributeName="y" values="59.5;73;59.5" dur="1.5s" repeatCount="indefinite"/></rect><rect x="208" y="53.5" width="5" height="57" rx="2.5" fill="#5eead4"><animate attributeName="height" values="57;23;57" dur="1.72s" repeatCount="indefinite"/><animate attributeName="y" values="53.5;70.6;53.5" dur="1.72s" repeatCount="indefinite"/></rect><rect x="221" y="70" width="5" height="24" rx="2.5" fill="#5eead4"><animate attributeName="height" values="24;10;24" dur="1.94s" repeatCount="indefinite"/><animate attributeName="y" values="70;77.2;70" dur="1.94s" repeatCount="indefinite"/></rect><rect x="234" y="72" width="5" height="20" rx="2.5" fill="#a5b4fc"><animate attributeName="height" values="20;8;20" dur="2.16s" repeatCount="indefinite"/><animate attributeName="y" values="72;78;72" dur="2.16s" repeatCount="indefinite"/></rect></g>
+</g>
+<g transform="translate(745 70) skewY(-13)">
+<path d="M0 0H310V118L298 130H-12V12Z" fill="#0a1827" stroke="#476679"/>
+<rect width="298" height="118" rx="12" fill="url(#face)" stroke="url(#edge)" stroke-opacity=".7"/>
+<circle cx="22" cy="20" r="3" fill="#5eead4"/><circle cx="34" cy="20" r="3" fill="#7890a4"/><circle cx="46" cy="20" r="3" fill="#7890a4"/>
+<path d="M0 36H298" stroke="#506a7a" opacity=".4"/>
+<text x="25" y="78" fill="#74e4ce" font-family="Consolas,monospace" font-size="22">~/camilo</text>
+<path d="M25 95H110" stroke="#7996a9" stroke-width="3" stroke-linecap="round"/>
+<rect x="230" y="58" width="11" height="22" rx="1" fill="#a5b4fc"><animate attributeName="opacity" values="1;1;0;0;1" dur="2.4s" repeatCount="indefinite"/></rect>
+</g>
+</g>
 </svg>
