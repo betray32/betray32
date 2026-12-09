@@ -11,3 +11,11 @@ I work with **Java**, make **music**, and like **Linux**.
 Most of my code here is backend work, integrations, and things I'm experimenting with.
 
 Outside of coding, I spend time making and producing music.
+
+<br />
+
+<div align="center">
+
+<img src="./assets/umbreon.svg" width="840" alt="Umbreon under the moonlight, with glowing rings and a swaying tail" />
+
+</div>
