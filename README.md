@@ -16,6 +16,6 @@ Outside of coding, I spend time making and producing music.
 
 <div align="center">
 
-<img src="./assets/umbreon-lunar-portrait.svg" width="840" alt="Umbreon face with golden rings against a moonlit night sky" />
+<img src="./assets/umbreon-crescent-night.svg" width="840" alt="Umbreon with a waning crescent moon and animated stars" />
 
 </div>
