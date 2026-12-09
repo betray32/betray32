@@ -1,60 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-labelledby="t d">
-<title id="t">Umbreon under the moonlight</title><desc id="d">An animated Umbreon with glowing yellow rings, blinking red eyes, a swaying tail, and drifting stars.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+<title id="title">Umbreon — black and gold</title><desc id="desc">A sleek Umbreon in side profile beneath a golden eclipse, with breathing, a swaying tail and glowing yellow rings.</desc>
 <defs>
-<linearGradient id="night" x2="1" y2="1"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#182237"/></linearGradient>
-<linearGradient id="fur" x2="1" y2="1"><stop stop-color="#303746"/><stop offset="1" stop-color="#10151f"/></linearGradient>
-<radialGradient id="moon"><stop stop-color="#e6dcac" stop-opacity=".14"/><stop offset="1" stop-color="#e6dcac" stop-opacity="0"/></radialGradient>
-<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="3"/></filter>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080909"/><stop offset=".6" stop-color="#14120c"/><stop offset="1" stop-color="#201a0b"/></linearGradient>
+<linearGradient id="fur" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#38372e"/><stop offset=".26" stop-color="#1b1c1b"/><stop offset=".65" stop-color="#0a0c0e"/><stop offset="1" stop-color="#151613"/></linearGradient>
+<linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff5a1"/><stop offset=".4" stop-color="#ffdd32"/><stop offset="1" stop-color="#bd841c"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#f5bd29" stop-opacity=".2"/><stop offset="1" stop-color="#f5bd29" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
 </defs>
-<rect width="840" height="240" rx="18" fill="url(#night)"/>
-<circle cx="655" cy="69" r="100" fill="url(#moon)"/>
-<path d="M673 37a30 30 0 1 0 14 47 29 29 0 0 1-14-47" fill="#d8d9bb" opacity=".85"/>
-<g fill="#bac7e7">
-<circle cx="92" cy="54" r="1.5"/><circle cx="206" cy="108" r="1"/><circle cx="315" cy="36" r="1.6"/><circle cx="549" cy="47" r="1.3"/><circle cx="755" cy="122" r="1.2"/>
-<g><animate attributeName="opacity" values=".2;1;.2" dur="4s" repeatCount="indefinite"/><path d="M170 39v8m-4-4h8M574 100v8m-4-4h8" stroke="#cad7f5" stroke-width="1.3"/></g>
-<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="8s" repeatCount="indefinite"/><circle cx="260" cy="73" r="1.3"/><circle cx="729" cy="37" r="1.4"/><circle cx="92" cy="143" r="1"/></g>
+<rect width="960" height="320" rx="20" fill="url(#bg)"/>
+<circle cx="510" cy="133" r="191" fill="url(#halo)"/>
+<circle cx="510" cy="130" r="99" fill="none" stroke="#e7b938" stroke-width="1" opacity=".2"/>
+<path d="M429 73A99 99 0 0 1 602 166" fill="none" stroke="url(#gold)" stroke-width="2" opacity=".65"/>
+<g fill="#e5bd55">
+<circle cx="122" cy="68" r="1"/><circle cx="245" cy="120" r="1.3"/><circle cx="783" cy="83" r="1.5"/><circle cx="844" cy="179" r="1"/><circle cx="685" cy="44" r="1"/>
+<g><animate attributeName="opacity" values=".15;.8;.15" dur="5s" repeatCount="indefinite"/><path d="M309 48v8m-4-4h8M727 159v8m-4-4h8" stroke="#e5bd55"/></g>
 </g>
-<path d="M100 209Q420 183 740 209" fill="none" stroke="#48516b" stroke-opacity=".3"/>
-<ellipse cx="422" cy="207" rx="87" ry="9" fill="#070b13" opacity=".7"/>
+<path d="M76 278Q480 251 884 278" fill="none" stroke="#b48c32" opacity=".18"/>
+<ellipse cx="502" cy="271" rx="176" ry="10" fill="#000" opacity=".65"/>
+<!-- far legs -->
+<path d="M463 195L478 219L468 259Q462 264 449 259L455 218L438 205M575 190L599 213L585 258Q577 263 565 258L576 219L551 205" fill="#0b0d0f" stroke="#484332" stroke-width="1.5"/>
 <g>
-<animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="3.8s" repeatCount="indefinite"/>
-<!-- tail -->
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0" dur="4s" repeatCount="indefinite"/>
+<!-- long raised tail -->
 <g>
-<animateTransform attributeName="transform" type="rotate" values="-4 460 178;8 460 178;-4 460 178" dur="4s" repeatCount="indefinite"/>
-<path d="M451 185C483 186 505 163 520 112Q524 101 529 111C547 156 518 201 466 201Z" fill="url(#fur)" stroke="#465064" stroke-width="2"/>
-<path d="M505 143Q518 151 531 150L529 163Q515 164 499 155Z" fill="#eaca57"/>
+<animateTransform attributeName="transform" type="rotate" values="-3 599 178;5 599 178;-3 599 178" dur="5.5s" repeatCount="indefinite"/>
+<path d="M592 184C636 183 670 147 685 102C694 80 704 60 716 53C721 50 721 57 721 65C725 119 705 179 666 201C641 215 617 211 599 202Z" fill="url(#fur)" stroke="#6c603c" stroke-width="1.5"/>
+<path d="M685 102Q700 111 716 108L711 127Q694 131 677 119Z" fill="url(#gold)"/>
 </g>
-<!-- torso and legs -->
-<path d="M393 137C378 153 374 179 383 197L397 202H453C468 186 461 156 447 138Z" fill="url(#fur)" stroke="#424b5e" stroke-width="2"/>
-<ellipse cx="387" cy="184" rx="16" ry="23" fill="#1b2230" stroke="#424b5e" stroke-width="2"/>
-<ellipse cx="454" cy="184" rx="16" ry="23" fill="#1b2230" stroke="#424b5e" stroke-width="2"/>
-<path d="M403 164L399 202Q405 210 418 204L420 170M437 164L441 202Q435 210 422 204L420 170" fill="#1b2230" stroke="#424b5e" stroke-width="2" stroke-linejoin="round"/>
-<!-- ears -->
-<path d="M391 103Q365 76 365 24Q367 12 375 24L410 91Z" fill="url(#fur)" stroke="#465064" stroke-width="2"/>
-<path d="M448 103Q474 76 474 24Q472 12 464 24L429 91Z" fill="url(#fur)" stroke="#465064" stroke-width="2"/>
-<path d="M367 44L388 48L395 62L369 58Z" fill="#eaca57"/>
-<path d="M472 44L451 48L444 62L470 58Z" fill="#eaca57"/>
-<!-- head -->
-<path d="M385 95Q397 82 420 87Q443 82 455 95L462 126Q459 148 433 155Q420 160 407 155Q381 148 378 126Z" fill="url(#fur)" stroke="#465064" stroke-width="2"/>
-<!-- luminous forehead ring -->
-<ellipse cx="420" cy="106" rx="10" ry="14" fill="none" stroke="#f0d56b" stroke-width="5"/>
-<g opacity=".3" filter="url(#glow)">
-<animate attributeName="opacity" values=".15;.65;.15" dur="3.8s" repeatCount="indefinite"/>
-<ellipse cx="420" cy="106" rx="10" ry="14" fill="none" stroke="#ffe584" stroke-width="6"/>
-<ellipse cx="387" cy="184" rx="7" ry="11" fill="none" stroke="#ffe584" stroke-width="4"/>
-<ellipse cx="454" cy="184" rx="7" ry="11" fill="none" stroke="#ffe584" stroke-width="4"/>
-</g>
-<ellipse cx="387" cy="184" rx="7" ry="11" fill="none" stroke="#eaca57" stroke-width="4"/>
-<ellipse cx="454" cy="184" rx="7" ry="11" fill="none" stroke="#eaca57" stroke-width="4"/>
-<!-- eyes and blink -->
+<!-- elongated torso -->
+<path d="M421 158C451 149 475 158 496 161C528 165 561 147 589 161C615 173 617 197 598 212C577 224 549 214 520 213L458 214C437 215 420 197 416 179Z" fill="url(#fur)" stroke="#6b6141" stroke-width="1.5"/>
+<path d="M466 164Q502 179 554 165" fill="none" stroke="#c4a454" stroke-opacity=".15" stroke-width="2"/>
+<!-- near hind leg -->
+<path d="M585 182C605 184 609 199 595 212L573 229L581 262Q579 269 556 266L550 227L568 205" fill="url(#fur)" stroke="#5a523a" stroke-width="1.6"/>
+<ellipse cx="585" cy="195" rx="12" ry="17" transform="rotate(26 585 195)" fill="none" stroke="url(#gold)" stroke-width="6"/>
+<!-- near foreleg -->
+<path d="M444 191Q458 199 454 222L445 263Q440 269 421 266Q418 262 423 258L428 217L424 196" fill="url(#fur)" stroke="#5a523a" stroke-width="1.6"/>
+<path d="M428 224L452 227L449 239L426 236Z" fill="url(#gold)"/>
+<!-- neck -->
+<path d="M449 182L435 139L396 125L391 166Q397 198 430 205" fill="url(#fur)" stroke="#6b6141" stroke-width="1.5"/>
+<!-- far ear -->
+<path d="M399 112Q395 76 419 35Q424 29 426 39L426 104Z" fill="#141614" stroke="#766644" stroke-width="1.5"/>
+<path d="M405 65L426 64L426 78L400 80Z" fill="#c49d27"/>
+<!-- head side profile, muzzle left -->
+<path d="M416 101Q395 90 379 103L362 123L345 132Q341 137 348 145L369 151Q377 169 398 166Q423 160 429 140Z" fill="url(#fur)" stroke="#766644" stroke-width="1.5"/>
+<!-- tall near ear -->
+<path d="M385 111Q364 88 361 34Q361 24 368 31Q398 59 404 105Z" fill="url(#fur)" stroke="#877343" stroke-width="1.6"/>
+<path d="M363 55L384 56L391 71L365 70Z" fill="url(#gold)"/>
+<path d="M370 45L388 88" fill="none" stroke="#b9a25a" stroke-opacity=".15" stroke-width="2"/>
+<!-- forehead marking -->
+<ellipse cx="375" cy="116" rx="6" ry="11" transform="rotate(32 375 116)" fill="none" stroke="url(#gold)" stroke-width="4.5"/>
+<!-- red eye blink -->
 <g>
-<animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.91;.93;.95;1" dur="5.5s" repeatCount="indefinite"/>
-<path d="M388 123Q398 117 407 128Q398 137 390 130Z" fill="#ca4b5b"/>
-<path d="M452 123Q442 117 433 128Q442 137 450 130Z" fill="#ca4b5b"/>
-<ellipse cx="400" cy="127" rx="2.5" ry="6" fill="#111621"/><ellipse cx="440" cy="127" rx="2.5" ry="6" fill="#111621"/>
-<circle cx="398" cy="124" r="1.7" fill="#ffdce1"/><circle cx="438" cy="124" r="1.7" fill="#ffdce1"/>
+<animate attributeName="opacity" values="1;1;0;1;1" keyTimes="0;.9;.93;.96;1" dur="6s" repeatCount="indefinite"/>
+<path d="M378 132Q389 124 398 128Q394 141 382 140Z" fill="#b83138"/>
+<path d="M380 132Q387 128 394 129" fill="none" stroke="#f58d65" stroke-width="1.5"/>
+<ellipse cx="390" cy="133" rx="2" ry="6" fill="#100e0e"/><circle cx="386" cy="131" r="1.4" fill="#fff3ca"/>
 </g>
-<path d="M416 140Q420 137 424 140L420 143Z" fill="#080d15"/>
-<path d="M414 148Q420 151 426 148" fill="none" stroke="#657085" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M344 134L351 133L349 138Z" fill="#050606"/>
+<path d="M352 145Q362 149 370 145" fill="none" stroke="#99865b" stroke-width="1" opacity=".6"/>
+<!-- pulsing gold highlights -->
+<g fill="none" stroke="#ffdd39" filter="url(#glow)">
+<animate attributeName="opacity" values=".12;.65;.12" dur="4s" repeatCount="indefinite"/>
+<ellipse cx="585" cy="195" rx="12" ry="17" transform="rotate(26 585 195)" stroke-width="7"/>
+<ellipse cx="375" cy="116" rx="6" ry="11" transform="rotate(32 375 116)" stroke-width="5"/>
+<path d="M428 230L450 233M365 62L385 63M689 111L711 117" stroke-width="8"/>
 </g>
+</g>
+<path d="M76 26H172M76 26V47M884 294H788M884 294V273" stroke="#c49b32" stroke-opacity=".3" fill="none"/>
 </svg>
