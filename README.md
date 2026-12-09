@@ -6,7 +6,6 @@
 
 ## Hi, I'm Camilo.
 
-I work with **Java**, make **music**, and like **Linux**.
 
 Most of my code here is backend work, integrations, and things I'm experimenting with.
 
